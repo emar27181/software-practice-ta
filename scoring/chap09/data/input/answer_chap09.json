@@ -1,0 +1,86 @@
+[
+  {
+    "ex": "02",
+    "check_type": "is_contained",
+    "stdin_stdout_answers": [
+      {
+        "stdin": "",
+        "stdout": " C\n C\n G\n C\n G\n N\n C\n G\n N\n M\n C\n G\n N\n M\nE\n C\n G\n N\n M\nE\nH",
+        "stdout_strict": "Copernicus\nCopernicus\nGalilei\nCopernicus\nGalilei\nNewton\nCopernicus\nGalilei\nNewton\nMaxwell\nCopernicus\nGalilei\nNewton\nMaxwell\nEinstein\nCopernicus\nGalilei\nNewton\nMaxwell\nEinstein\nHeisenberg",
+        "memo": "テーブル構造を常時確認できるようにしているかのテスト"
+      }
+    ]
+  },
+  {
+    "ex": "03",
+    "check_type": "contains_any",
+    "stdin_stdout_answers": [
+      {
+        "stdin": "I C 30\nI B 20\nI A 10\nS A\nS B\nS C\n",
+        "stdout": "10 20 30",
+        "memo": "正しく検索できるかどうかのテスト"
+      },
+      {
+        "stdin": "S A\n",
+        "stdout": ["not found", "not", "unregistered","見つかりません", "存在しません", "登録されていません", "未登録"],
+        "memo": "存在しないキーを検索したときのテスト(※stdoutはあくまで一例)"
+      },
+      {
+        "stdin": "I A 10\nI A 10\n",
+        "stdout": ["already exists", "already", "used", "registered","duplicate","duplication","dual","既に", "すでに", "重複", "二重", "2重", "２重"],
+        "memo": "同じキーを2回挿入したときのテスト(※stdoutはあくまで一例)"
+      }
+    ]
+  },
+  {
+    "ex": "05",
+    "check_type": "contains_any",
+    "stdin_stdout_answers": [
+      {
+        "stdin": "I C 30\nI B 20\nI A 10\nS A\nS B\nS C\n",
+        "stdout": "10 20 30",
+        "memo": "正しく検索できるかどうかのテスト"
+      },
+      {
+        "stdin": "S A\n",
+        "stdout": ["not found", "not", "unregistered","見つかりません", "存在しません", "登録されていません", "未登録"],
+        "memo": "存在しないキーを検索したときのテスト(※stdoutはあくまで一例), 二分探索では二重登録のチェックはしなくてよいとの明記(教科書p101)"
+      },
+      {
+        "stdin": "I C 10\n I B 20\n I A 30",
+        "stdout": "A B C",
+        "memo": "テーブル構造を常時確認できるようにしているかのテスト(二分探索->アルファベット順)"
+      }
+    ]
+  },
+  {
+    "ex": "06-linear",
+    "check_type": "is_contained",
+    "stdin_stdout_answers": [
+      {
+        "stdin": "@file:shaks12.txt",
+        "stdout": "@file:shaks12_result.txt"
+      }
+    ]
+  },
+  {
+    "ex": "06-binary",
+    "check_type": "is_contained",
+    "stdin_stdout_answers": [
+      {
+        "stdin": "@file:shaks12.txt",
+        "stdout": "@file:shaks12_result.txt"
+      }
+    ]
+  },
+  {
+    "ex": "-1",
+    "check_type": "is_contained",
+    "stdin_stdout_answers": [
+      {
+        "stdin": "-1",
+        "stdout": "-1"
+      }
+    ]
+  }
+]

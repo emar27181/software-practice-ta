@@ -1,0 +1,95 @@
+[
+  {
+    "ex": "01",
+    "check_type": "is_contained",
+    "stdin_stdout_answers": [
+      {
+        "stdin": "",
+        "stdout": "",
+        "memo": ""
+      }
+    ]
+  },
+  {
+    "ex": "02",
+    "check_type": "is_contained",
+    "stdin_stdout_answers": [
+      {
+        "stdin": "abcdef\nabc",
+        "stdout": "abc",
+        "memo": ""
+      }
+    ]
+  },
+  {
+    "ex": "03",
+    "check_type": "is_contained",
+    "stdin_stdout_answers": [
+      {
+        "stdin": "abcdef",
+        "stdout": "6",
+        "memo": ""
+      }
+    ]
+  },
+  {
+    "ex": "04",
+    "check_type": "is_contained",
+    "stdin_stdout_answers": [
+      {
+        "stdin": "abcdef\nabc",
+        "stdout": "abcdefabc",
+        "memo": ""
+      }
+    ]
+  },
+  {
+    "ex": "05",
+    "check_type": "is_contained",
+    "stdin_stdout_answers": [
+      {
+        "stdin": "abc\nbde",
+        "stdout": "1",
+        "memo": ""
+      }
+    ]
+  },
+  {
+    "ex": "06",
+    "check_type": "is_contained",
+    "stdin_stdout_answers": [
+      {
+        "stdin": "abcdef\ncde",
+        "stdout": "cdef",
+        "memo": ""
+      }
+    ]
+  },
+  {
+    "ex": "07",
+    "check_type": "is_contained",
+    "stdin_stdout_answers": [
+      {
+        "stdin": "123",
+        "stdout": "123",
+        "memo": ""
+      },
+      {
+        "stdin": "",
+        "stdout": "",
+        "memo": ""
+      }
+    ]
+  },
+  {
+    "ex": "08",
+    "check_type": "is_contained",
+    "stdin_stdout_answers": [
+      {
+        "stdin": "abcdef\ndcef",
+        "stdout": "cdef",
+        "memo": ""
+      }
+    ]
+  }
+]

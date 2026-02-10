@@ -1,0 +1,40 @@
+[
+  {
+    "ex": "01",
+    "check_type": "is_contained",
+    "stdin_stdout_answers": [
+      {
+        "stdin": "hoge",
+        "stdout": "fuga",
+        "memo": "テストケース1の説明"
+      },
+      {
+        "stdin": "foo",
+        "stdout": "bar",
+        "memo": "テストケース2の説明"
+      }
+    ]
+  },
+  {
+    "ex": "02",
+    "check_type": "is_contained",
+    "stdin_stdout_answers": [
+      {
+        "stdin": "test_input",
+        "stdout": "test_output",
+        "memo": "テストケース1の説明"
+      }
+    ]
+  },
+  {
+    "ex": "03",
+    "check_type": "is_contained",
+    "stdin_stdout_answers": [
+      {
+        "stdin": "sample",
+        "stdout": "result",
+        "memo": "テストケース1の説明"
+      }
+    ]
+  }
+]
