@@ -1,0 +1,76 @@
+[
+  {
+    "ex": "01",
+    "check_type": "is_contained",
+    "stdin_stdout_answers": [
+      {
+        "stdin": "",
+        "stdout": "Hello World",
+        "memo": "Hello Worldを出力"
+      }
+    ]
+  },
+  {
+    "ex": "02",
+    "check_type": "is_contained",
+    "stdin_stdout_answers": [
+      {
+        "stdin": "3 5",
+        "stdout": "8",
+        "memo": "3+5=8"
+      },
+      {
+        "stdin": "10 20",
+        "stdout": "30",
+        "memo": "10+20=30"
+      },
+      {
+        "stdin": "-5 8",
+        "stdout": "3",
+        "memo": "-5+8=3"
+      }
+    ]
+  },
+  {
+    "ex": "03",
+    "check_type": "is_contained",
+    "stdin_stdout_answers": [
+      {
+        "stdin": "0",
+        "stdout": "1",
+        "memo": "0!=1"
+      },
+      {
+        "stdin": "5",
+        "stdout": "120",
+        "memo": "5!=120"
+      },
+      {
+        "stdin": "10",
+        "stdout": "3628800",
+        "memo": "10!=3628800"
+      }
+    ]
+  },
+  {
+    "ex": "04",
+    "check_type": "is_contained",
+    "stdin_stdout_answers": [
+      {
+        "stdin": "5\n3 7 2 9 1",
+        "stdout": "9",
+        "memo": "最大値=9"
+      },
+      {
+        "stdin": "4\n-5 -2 -8 -1",
+        "stdout": "-1",
+        "memo": "最大値=-1（負数のみ）"
+      },
+      {
+        "stdin": "3\n100 50 75",
+        "stdout": "100",
+        "memo": "最大値=100"
+      }
+    ]
+  }
+]

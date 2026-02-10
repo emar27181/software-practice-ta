@@ -1,0 +1,1000 @@
+ 1050  gemini
+ 1051  <ProjectCard
+ 1052  href='https://emar27181.github.io/'
+ 1053  heading='p5.js演習ブラウザ'
+ 1054  subheading='研究で作成した成果物を展示しています．'
+ 1055  imagePath='/src/assets/demo-site.png'
+ 1056  altText='Example'
+ 1057  class='w-full'
+ 1058  target='_blank'
+ 1059  />sl
+ 1060  sl
+ 1061  ls
+ 1062  sl
+ 1063  claude
+ 1064  npm run dev
+ 1065  claude
+ 1066  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex11-04.c -o ex11-04 && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex11-04
+ 1067  gcc ex11-04.c -o ex11-04.o
+ 1068  ./ex11-04.o < shaks12/shaks12.txt 
+ 1069  /bin/python /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/printEnvVariablesToFile.py /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/deactivate/bash/envVars.txt
+ 1070  claude
+ 1071  gcc ex11-01.c -o ex11-01.o
+ 1072  cd src/pastSubmitted/
+ 1073  gcc ex11-01.c -o ex11-01.o
+ 1074  ./ex11-01.o 
+ 1075  gcc ex11-01.c -o ex11-01.o
+ 1076  ./ex11-01.o 
+ 1077  gcc ex11-01.c -o ex11-01.o
+ 1078  ./ex11-01.o 
+ 1079  gcc ex11-01.c -o ex11-01.o
+ 1080  clear
+ 1081  ./ex11-04.o 
+ 1082  ./ex11-04.o < shaks12/shaks12
+ 1083  ./ex11-04.o < shaks12/shaks12.txt 
+ 1084  gcc ex11-04.c -o ex11-04.o
+ 1085  ./ex11-04.o < shaks12/shaks12.txt 
+ 1086  gcc ex11-04.c -o ex11-04.o
+ 1087  ./ex11-04.o < shaks12/shaks12.txt 
+ 1088  claude
+ 1089  npm run dev
+ 1090  claude
+ 1091  npm run dev
+ 1092  /bin/python /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/printEnvVariablesToFile.py /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/deactivate/bash/envVars.txt
+ 1093  claude
+ 1094  netlify deploy --prod
+ 1095  claude
+ 1096  netlify deploy --prod
+ 1097  claude
+ 1098  netlify deploy --prod
+ 1099  claude 
+ 1100  npm run dev
+ 1101  /bin/python /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/printEnvVariablesToFile.py /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/deactivate/bash/envVars.txt
+ 1102  claude
+ 1103  netlify deploy --prod
+ 1104  /bin/python /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/printEnvVariablesToFile.py /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/deactivate/bash/envVars.txt
+ 1105  ls
+ 1106  claude
+ 1107  python3 src/scoring_2025a/sandbox.py 
+ 1108  src/scoring_2025a/sandbox.py
+ 1109  python3 src/scoring_2025a/sandbox.py 
+ 1110  python src/scoring_2025a/show_result.py 09 02 1
+ 1111  python src/scoring_2025a/show_result.py 09 03 1
+ 1112  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1113  src/scoring_2025a/chap09/program/ex02/理工_2_14_001_157R247118_アカギ_ユウマ_1_ex02.o
+ 1114  claude
+ 1115  ls
+ 1116  lsc ../
+ 1117  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1118  claude
+ 1119  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/tempCodeRunnerFile.py"
+ 1120  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"src/scoring_2025a/chap09/program/ex03/理工_2_14_001_157R247118_アカギ_ユウマ_1_ex03.o
+ 1121  src/scoring_2025a/chap09/program/ex03/理工_2_14_001_157R247118_アカギ_ユウマ_1_ex03.o
+ 1122  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1123  clear
+ 1124  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1125  python src/scoring_2025a/show_result.py 05 02 1
+ 1126  python src/scoring_2025a/show_result.py 05 02 1
+ 1127  claude
+ 1128  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1129  claude
+ 1130  /bin/python /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/printEnvVariablesToFile.py /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/deactivate/bash/envVars.txt
+ 1131  claude
+ 1132  claude
+ 1133  netlify deploy --prod
+ 1134  claude
+ 1135  npm run dev
+ 1136  /bin/python /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/printEnvVariablesToFile.py /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/deactivate/bash/envVars.txt
+ 1137  npm run dev
+ 1138  claude
+ 1139  npm run dev
+ 1140  claude
+ 1141  cd ../
+ 1142  git clone git@github.com:emar27181/my-p5js-gallery-project.git
+ 1143  code my-p5js-gallery-project/
+ 1144  npm run dev
+ 1145  claude
+ 1146  /bin/python /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/printEnvVariablesToFile.py /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/deactivate/bash/envVars.txt
+ 1147  npm run dev
+ 1148  git checkout -b edit
+ 1149  git branch
+ 1150  claude
+ 1151  npm run dev
+ 1152  claude 
+ 1153  npm run dev
+ 1154  git push origin feature/loading-screen-and-ux-improvements 
+ 1155  git checkout main
+ 1156  git pukll
+ 1157  git pull
+ 1158  git branch
+ 1159  git branch -d feature/loading-screen-and-ux-improvements 
+ 1160  git checkout -b edit
+ 1161  npm run dev
+ 1162  claude
+ 1163  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1164  claude
+ 1165  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1166  /bin/python /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/printEnvVariablesToFile.py /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/deactivate/bash/envVars.txt
+ 1167  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1168  claude
+ 1169  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex02/" && gcc -fexec-charset=CP932 理工_2_14_060_157R247045_ヤマシタ_シンノスケ_1_9-2.c -o 理工_2_14_060_157R247045_ヤマシタ_シンノスケ_1_9-2 && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex02/"理工_2_14_060_157R247045_ヤマシタ_シンノスケ_1_9-2
+ 1170  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex02/" && gcc -fexec-charset=CP932 理工_2_14_020_157R247087_カナウチ_ユウト_1_line.c -o 理工_2_14_020_157R247087_カナウチ_ユウト_1_line && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex02/"理工_2_14_020_157R247087_カナウチ_ユウト_1_line
+ 1171  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex02/" && gcc -fexec-charset=CP932 理工_2_14_024_157R247137_ゴトウ_ミズキ_1_ex02.c -o 理工_2_14_024_157R247137_ゴトウ_ミズキ_1_ex02 && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex02/"理工_2_14_024_157R247137_ゴトウ_ミズキ_1_ex02
+ 1172  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex02/" && gcc -fexec-charset=CP932 理工_2_14_035_157R247121_タキグチ_アキヒロ_1_2.c -o 理工_2_14_035_157R247121_タキグチ_アキヒロ_1_2 && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex02/"理工_2_14_035_157R247121_タキグチ_アキヒロ_1_2
+ 1173  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex02/" && gcc -fexec-charset=CP932 理工_2_14_046_157R247026_ナミキ_キョウスケ_1_00.c -o 理工_2_14_046_157R247026_ナミキ_キョウスケ_1_00 && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex02/"理工_2_14_046_157R247026_ナミキ_キョウスケ_1_00
+ 1174  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex02/" && gcc -fexec-charset=CP932 理工_2_14_049_157R247116_ニシヤマ_ユウタ_1_ex1.c -o 理工_2_14_049_157R247116_ニシヤマ_ユウタ_1_ex1 && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex02/"理工_2_14_049_157R247116_ニシヤマ_ユウタ_1_ex1
+ 1175  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex02/" && gcc -fexec-charset=CP932 理工_2_14_060_157R247045_ヤマシタ_シンノスケ_1_9-2.c -o 理工_2_14_060_157R247045_ヤマシタ_シンノスケ_1_9-2 && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex02/"理工_2_14_060_157R247045_ヤマシタ_シンノスケ_1_9-2
+ 1176  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex02/" && gcc -fexec-charset=CP932 理工_2_14_101_157R237083_マセ_ダイチ_1_ex02.c -o 理工_2_14_101_157R237083_マセ_ダイチ_1_ex02 && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex02/"理工_2_14_101_157R237083_マセ_ダイチ_1_ex02
+ 1177  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1178  clear
+ 1179  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1180  clear
+ 1181  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1182  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py" > result_ex09_02.txt
+ 1183  code result_ex09_02.txt 
+ 1184  src/scoring_2025a/chap09/program/ex02/理工_2_14_003_157R247011_イイムロ_エイタ_1_linear2.o
+ 1185  src/scoring_2025a/chap09/program/ex02/理工_2_14_005_157R247097_イシツカ_タケル_1_ex01.o
+ 1186  src/scoring_2025a/chap09/program/ex02/理工_2_14_017_157R247029_オバタ_ソウ_1_ex01-2.o
+ 1187  src/scoring_2025a/chap09/program/ex02/理工_2_14_017_157R247029_オバタ_ソウ_2_ex01.o
+ 1188  src/scoring_2025a/chap09/program/ex02/理工_2_14_018_157R247009_カクタ_アキユキ_1_ex01.o
+ 1189  src/scoring_2025a/chap09/program/ex02/理工_2_14_019_157R247062_カナイ_ショウゴ_1_ex02.o
+ 1190  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1191  clear
+ 1192  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1193  clear
+ 1194  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1195  clear
+ 1196  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1197  clear
+ 1198  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1199  clear
+ 1200  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1201  clear
+ 1202  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1203  clear
+ 1204  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1205  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1206  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex03/" && gcc -fexec-charset=CP932 理工_2_14_063_157R247047_ヤマモト_コウタ_1_03.c -o 理工_2_14_063_157R247047_ヤマモト_コウタ_1_03 && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex03/"理工_2_14_063_157R247047_ヤマモト_コウタ_1_03
+ 1207  claude
+ 1208  clear
+ 1209  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex03/" && gcc -fexec-charset=CP932 理工_2_14_063_157R247047_ヤマモト_コウタ_1_03.c -o 理工_2_14_063_157R247047_ヤマモト_コウタ_1_03 && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex03/"理工_2_14_063_157R247047_ヤマモト_コウタ_1_03
+ 1210  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1211  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex03/" && gcc -fexec-charset=CP932 理工_2_14_063_157R247047_ヤマモト_コウタ_1_03.c -o 理工_2_14_063_157R247047_ヤマモト_コウタ_1_03 && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex03/"理工_2_14_063_157R247047_ヤマモト_コウタ_1_03
+ 1212  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex03/" && gcc -fexec-charset=CP932 理工_2_14_063_157R247047_ヤマモト_コウタ_1_03.c -o 理工_2_14_063_157R247047_ヤマモト_コウタ_1_03 && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex03/"理工_2_14_063_157R247047_ヤマモト_コウタ_1_03
+ 1213  claude
+ 1214  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1215  ls src/scoring_2025a/chap09/data/output/result_chap09_ex06-binary
+ 1216  ls src/scoring_2025a/chap09/data/output/result_chap09_ex06-binary/*stdin*
+ 1217  mkdir src/scoring_2025a/chap09/data/output/result_chap09_ex06-binary/tmp
+ 1218  mv src/scoring_2025a/chap09/data/output/result_chap09_ex06-binary/*stdin* tmp 
+ 1219  ls src/scoring_2025a/chap09/data/output/result_chap09_ex06-binary/
+ 1220  ls
+ 1221  ls src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/
+ 1222  ls src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/*stdin*
+ 1223  mkdir src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/tmp
+ 1224  mv src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/*stdin* tmp
+ 1225  ;s src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/
+ 1226  ls src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/
+ 1227  ls src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/ | wc
+ 1228  ls src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/ | wcpython -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1229  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1230  ls src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/ | wcpython -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1231  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/utils/tempCodeRunnerFile.py"
+ 1232  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1233  ls src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/ 
+ 1234  cat src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/ 
+ 1235  cat src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/*.txt
+ 1236  cat src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/*.txt | grep "few"
+ 1237  cat src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/*.txt | 
+ 1238  cat src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/*.txt 
+ 1239  cat src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/*.txt | corrival
+ 1240  cat src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/*.txt | grep corrival
+ 1241  cat src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/*.txt | grep corrivals
+ 1242  cat src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/*.txt | grep corrivals | wc
+ 1243  ls src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/*.txt | wc
+ 1244  ls src/scoring_2025a/chap09/program/ex06-linear/*.c | wc
+ 1245  ls src/scoring_2025a/chap09/data/output/result_chap09_ex06-binary/*.txt | wc
+ 1246  cat src/scoring_2025a/chap09/data/output/result_chap09_ex06-binary/*.txt | grep corrivals | wc
+ 1247  ls src/scoring_2025a/chap09/program/ex06-binary/*.c | wc
+ 1248  /bin/python /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/printEnvVariablesToFile.py /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/deactivate/bash/envVars.txt
+ 1249  npm run dev
+ 1250  netlify deploy --prod
+ 1251  claude
+ 1252  npm run dev
+ 1253  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1254  cd
+ 1255  ls -a
+ 1256  pwd
+ 1257  cd ../
+ 1258  ls
+ 1259  cd
+ 1260  pwd
+ 1261  cd ../../
+ 1262  ls
+ 1263  cd bin
+ 1264  ls
+ 1265  ls | grep grep
+ 1266  ls | grep man
+ 1267  ls | wc
+ 1268  ls
+ 1269  ls | grep ssh
+ 1270  ls | grep ls
+ 1271  man fa
+ 1272  ls | grep sl
+ 1273  sl
+ 1274  cd
+ 1275  code .bashrc
+ 1276  l
+ 1277  claude
+ 1278  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1279  clear
+ 1280  /bin/python /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/printEnvVariablesToFile.py /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/deactivate/bash/envVars.txt
+ 1281  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1282  clear
+ 1283  clearpython -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1284  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1285  claude
+ 1286  ls
+ 1287  claude
+ 1288  npm run dev
+ 1289  claude
+ 1290  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1291  clear 
+ 1292  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1293  clear
+ 1294  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1295  diff -w src/scoring_2025a/chap09/data/input/shaks12_result_reveased.txt
+ 1296  diff -w src/scoring_2025a/chap09/data/input/shaks12_result_reveased.txt src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/理工_2_14_004_157R247040_イケダ_ナオヤ_1_ex06-1_case01_stdout.txt
+ 1297  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex09-03-binary.c -o ex09-03-binary && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex09-03-binary
+ 1298  ./ex09-03-binary.o < shaks12/shaks12.txt > tmp.txt
+ 1299  cat tmp.txt 
+ 1300  ls
+ 1301  diff -w tmp.txt shaks12/shaks12_result.txt 
+ 1302  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex09-03-binary.c -o ex09-03-binary && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex09-03-binary < shaks12/shaks12.txt 
+ 1303  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex09-03-binary.c -o ex09-03-binary && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex09-03-binary < shaks12/shaks12.txt > tmp.txt 
+ 1304  diff -w tmp.txt shaks12/shaks12_result.txt 
+ 1305  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex09-03-binary.c -o ex09-03-binary && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex09-03-binary < shaks12/shaks12.txt > tmp.txt 
+ 1306  diff -w tmp.txt shaks12/shaks12_result.txt 
+ 1307  cat tmp.txt 
+ 1308  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-linear/" && gcc -fexec-charset=CP932 理工_2_14_010_157R247014_ウメザキ_ナオジロウ_1_ex06_1.c -o 理工_2_14_010_157R247014_ウメザキ_ナオジロウ_1_ex06_1 && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-linear/"理工_2_14_010_157R247014_ウメザキ_ナオジロウ_1_ex06_1
+ 1309  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-linear/" && gcc -fexec-charset=CP932 理工_2_14_010_157R247014_ウメザキ_ナオジロウ_1_ex06_1.c -o 理工_2_14_010_157R247014_ウメザキ_ナオジロウ_1_ex06_1 && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-linear/"理工_2_14_010_157R247014_ウメザキ_ナオジロウ_1_ex06_1 < ../../data/input/shaks12.txt
+ 1310  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-linear/" && gcc -fexec-charset=CP932 理工_2_14_010_157R247014_ウメザキ_ナオジロウ_1_ex06_1.c -o 理工_2_14_010_157R247014_ウメザキ_ナオジロウ_1_ex06_1 && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-linear/"理工_2_14_010_157R247014_ウメザキ_ナオジロウ_1_ex06_1 < ../../data/input/shaks12.txt > umezali.txt
+ 1311  cat umezali.txt 
+ 1312  mv umezali.txt umezaki.txt
+ 1313  cat umezaki.txt 
+ 1314  cp ../../data/input/shaks12_result ./
+ 1315  cp ../../data/input/shaks12_result.txt ./
+ 1316  cat shaks12_result.txt 
+ 1317  diff -w  umezaki.txt  shaks12_result.txt 
+ 1318  diff -w src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/理工_2_14_012_157R247112_オオタケ_ライキ_1_661_case01_stdout.txt shaks12_result.txt 
+ 1319  cd ../../../../
+ 1320  cd ../
+ 1321  diff -w src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/理工_2_14_012_157R247112_オオタケ_ライキ_1_661_case01_stdout.txt src/scoring_2025a/chap09/data/input/shaks12_result_reveased.txt
+ 1322  diff -w  src/scoring_2025a/chap09/data/input/shaks12_result_reveased.txt
+ 1323  diff -w  src/scoring_2025a/chap09/data/input/shaks12_result_reveased.txt src/scoring_2025a/chap09/data/output/result_chap09_ex06-linear/理工_2_14_042_157R247128_デミズ_セイノスケ_1_senkei_case01_stdout.txt
+ 1324  clear
+ 1325  diff -w src/scoring_2025a/chap09/data/input/shaks12_result_reveased.txt
+ 1326  diff -w src/scoring_2025a/chap09/data/input/shaks12_result_reveased.txt src/scoring_2025a/chap09/data/output/result_chap09_ex06-binary/理工_2_14_004_157R247040_イケダ_ナオヤ_1_ex06-2_case01_stdout.txt
+ 1327  diff -w src/scoring_2025a/chap09/data/input/shaks12_result_reveased.txt src/scoring_2025a/chap09/data/output/result_chap09_ex06-binary/理工_2_14_012_157R247112_オオタケ_ライキ_1_662_case01_stdout.txt
+ 1328  diff -w src/scoring_2025a/chap09/data/input/shaks12_result_reveased.txt src/scoring_2025a/chap09/data/output/result_chap09_ex06-binary/理工_2_14_042_157R247128_デミズ_セイノスケ_1_Nibun06_case01_stdout.txt
+ 1329  claude
+ 1330  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1331  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-binary/" && gcc -fexec-charset=CP932 tempCodeRunnerFile.c -o tempCodeRunnerFile && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-binary/"tempCodeRunnerFile
+ 1332  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-binary/" && gcc -fexec-charset=CP932 理工_2_14_010_157R247014_ウメザキ_ナオジロウ_1_ex06_2.c -o 理工_2_14_010_157R247014_ウメザキ_ナオジロウ_1_ex06_2 && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-binary/"理工_2_14_010_157R247014_ウメザキ_ナオジロウ_1_ex06_2
+ 1333  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-binary/" && gcc -fexec-charset=CP932 理工_2_14_010_157R247014_ウメザキ_ナオジロウ_1_ex06_2.c -o 理工_2_14_010_157R247014_ウメザキ_ナオジロウ_1_ex06_2 && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-binary/"理工_2_14_010_157R247014_ウメザキ_ナオジロウ_1_ex06_2 < ../../data/input/shaks12.txt > umezaki_binary.txt
+ 1334  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-binary/" && gcc -fexec-charset=CP932 理工_2_14_010_157R247014_ウメザキ_ナオジロウ_1_ex06_2.c -o 理工_2_14_010_157R247014_ウメザキ_ナオジロウ_1_ex06_2 && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-binary/"理工_2_14_010_157R247014_ウメザキ_ナオジロウ_1_ex06_2 < ../../data/input/shaks12.txt 
+ 1335  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-binary/" && gcc -fexec-charset=CP932 理工_2_14_010_157R247014_ウメザキ_ナオジロウ_1_ex06_2.c -o 理工_2_14_010_157R247014_ウメザキ_ナオジロウ_1_ex06_2 && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-binary/"理工_2_14_010_157R247014_ウメザキ_ナオジロウ_1_ex06_2 < ../../data/input/shaks12.txt > umezaki_binary.txt
+ 1336  diff -w umezaki_binary.txt ../../data/input/shaks12_result
+ 1337  diff -w umezaki_binary.txt ../../data/input/shaks12_result.txt 
+ 1338  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1339  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-binary/" && gcc -fexec-charset=CP932 理工_2_14_014_157R247096_オガワ_タクマ_1_ex8.c -o 理工_2_14_014_157R247096_オガワ_タクマ_1_ex8 && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-binary/"理工_2_14_014_157R247096_オガワ_タクマ_1_ex8
+ 1340  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-binary/" && gcc -fexec-charset=CP932 理工_2_14_014_157R247096_オガワ_タクマ_1_ex8.c -o 理工_2_14_014_157R247096_オガワ_タクマ_1_ex8 && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-binary/"理工_2_14_014_157R247096_オガワ_タクマ_1_ex8 < ../../data/input/shaks12.txt 
+ 1341  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-binary/" && gcc -fexec-charset=CP932 理工_3_14_051_157R237137_テヅカ_リク_1_ex07.c -o 理工_3_14_051_157R237137_テヅカ_リク_1_ex07 && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-binary/"理工_3_14_051_157R237137_テヅカ_リク_1_ex07
+ 1342  cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-binary/" && gcc -fexec-charset=CP932 理工_3_14_051_157R237137_テヅカ_リク_1_ex07.c -o 理工_3_14_051_157R237137_テヅカ_リク_1_ex07 && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-binary/"理工_3_14_051_157R237137_テヅカ_リク_1_ex07 < ../../data/input/shaks12.txt 
+ 1343  time cd "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-binary/" && gcc -fexec-charset=CP932 理工_3_14_051_157R237137_テヅカ_リク_1_ex07.c -o 理工_3_14_051_157R237137_テヅカ_リク_1_ex07 && "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/chap09/program/ex06-binary/"理工_3_14_051_157R237137_テヅカ_リク_1_ex07 < ../../data/input/shaks12.txt > teduka.txtpython -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1344  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1345  /usr/bin/env python3 "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/tempCodeRunnerFile.py"
+ 1346  cd ../../../../../
+ 1347  /usr/bin/env python3 "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/tempCodeRunnerFile.py"
+ 1348  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/tempCodeRunnerFile.py"
+ 1349  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1350  /bin/python /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/printEnvVariablesToFile.py /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/deactivate/bash/envVars.txt
+ 1351  npm run dev
+ 1352  claude
+ 1353  claude
+ 1354  cd ../
+ 1355  ls
+ 1356  pip install git@github.com:emar27181/valorant-vct-viewer.git
+ 1357  git clone git@github.com:emar27181/valorant-vct-viewer.git
+ 1358  code valorant-vct-viewer/
+ 1359  git checkout -b edit
+ 1360  git branch
+ 1361  claude
+ 1362  npm run dev
+ 1363  claude
+ 1364  npm run dev
+ 1365  netlify deploy --prod
+ 1366  npm run dev
+ 1367  netlify deploy --prod
+ 1368  claude
+ 1369  npm run dev
+ 1370  claude
+ 1371  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py"
+ 1372  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025a/sandbox.py" > tmp.txt
+ 1373  cat tmp
+ 1374  cat tmp.txt 
+ 1375  cat tmp.txt | grep "0回"
+ 1376  cat tmp.txt | grep "0回" -r
+ 1377  cat tmp.txt | grep "0回" -v
+ 1378  ls src/scoring_2025a/chap09/data/output/tmp/result_ex06-binary/*in.txt
+ 1379  mkdir  src/scoring_2025a/chap09/data/output/tmp/result_ex06-binary/tmp
+ 1380  mv src/scoring_2025a/chap09/data/output/tmp/result_ex06-binary/*in.txt tmp
+ 1381  ./src/scoring_2025a/chap09/program/ex06-binary/理工_3_14_051_157R237137_テヅカ_リク_1_ex07.o
+ 1382  ./src/scoring_2025a/chap09/program/ex06-binary/理工_3_14_051_157R237137_テヅカ_リク_1_ex07.o 
+ 1383  ./src/scoring_2025a/chap09/program/ex06-binary/理工_2_14_064_157R247037_ワカバヤシ_イッセイ_1_ex6bi.o
+ 1384  echo "a b c"
+ 1385  echo "a b c" > test.txt
+ 1386  ./src/scoring_2025a/chap09/program/ex06-binary/理工_2_14_064_157R247037_ワカバヤシ_イッセイ_1_ex6bi.o  < test.txt 
+ 1387  ./src/scoring_2025a/chap09/program/ex06-binary/理工_3_14_051_157R237137_テヅカ_リク_1_ex07.o < test.txt 
+ 1388  ./src/scoring_2025a/chap09/program/ex06-binary/理工_2_14_064_157R247037_ワカバヤシ_イッセイ_1_ex6bi.o  < src/pastSubmitted/shaks12/shaks12.txt 
+ 1389  ./src/scoring_2025a/chap09/program/ex06-binary/理工_3_14_051_157R237137_テヅカ_リク_1_ex07.o < src/pastSubmitted/shaks12/shaks12.txt 
+ 1390  npm run dev
+ 1391  claude
+ 1392  claude
+ 1393  npm run dev
+ 1394  netlify deploy --prod
+ 1395  python venv   API Error (529 {"type":"error","error":{"type":"overloaded_error","message":"Overloaded"}}) · Retrying in 2 seconds… (attempt 3/10)-m venv
+ 1396  python -m venv venv
+ 1397  source venv/bin/activate
+ 1398  claude
+ 1399  pip install yt-dlp
+ 1400  pip freeze > requirements.txt
+ 1401  cat requirements.txt 
+ 1402  /home/ema_ryu/valorant-map-project/venv/bin/python
+ 1403  python -u "/home/ema_ryu/valorant-map-project/scripts/get_youtube_playlist_data.py"
+ 1404  python -u "/home/ema_ryu/valorant-map-project/scripts/get_youtube_playlist_data.py"
+ 1405  cat scripts/data/output/youtube_playlist_data_cypher.jso
+ 1406  cat scripts/data/output/youtube_playlist_data_cypher.json
+ 1407  cat scripts/data/output/youtube_playlist_data_cypher.jsoon
+ 1408  cat scripts/data/output/youtube_playlist_data_cypher.jsoo
+ 1409  cat scripts/data/output/youtube_playlist_data_cypher.json
+ 1410  cat scripts/data/output/youtube_playlist_data_cypher.json| grep "Unknown"
+ 1411  cat scripts/data/output/youtube_playlist_data_cypher.json| grep "Unknown" | wc
+ 1412  cat scripts/data/output/youtube_playlist_data_cypher.json| grep "Unknown Map" 
+ 1413  cat scripts/data/output/youtube_playlist_data_cypher.json| grep "map": "Unknown Map"
+ 1414  cat scripts/data/output/youtube_playlist_data_cypher.json| grep '"map": "Unknown Map"'
+ 1415  cat scripts/data/output/youtube_playlist_data_cypher.json| grep '"map": "Unknown Map"' | wc
+ 1416  cat scripts/data/output/youtube_playlist_data_cypher.json| wc
+ 1417  cat scripts/data/output/youtube_playlist_data_cypher.json| grep '"map":' 
+ 1418  cat scripts/data/output/youtube_playlist_data_cypher.json| grep '"map": "Unknown Map"' | wc
+ 1419  cat scripts/data/output/youtube_playlist_data_cypher.json| grep '"map":' | wc
+ 1420  cat scripts/data/output/youtube_playlist_data_cypher.json| grep '"position": "Unknown"' | wc
+ 1421  cat scripts/data/output/youtube_playlist_data_cypher.json| grep '"Position": "Unknown"' | wc
+ 1422  cat scripts/data/output/youtube_playlist_data_cypher.json| grep ' "position": "Unknown' | wc
+ 1423  python -u "/home/ema_ryu/valorant-map-project/scripts/sandbox.py"
+ 1424  netlify deploy --prod
+ 1425  claued
+ 1426  claude
+ 1427  claude
+ 1428  python -u "/home/ema_ryu/valorant-map-project/scripts/get_youtube_playlist_data.py"
+ 1429  pip install pandas
+ 1430  python -u "/home/ema_ryu/valorant-map-project/scripts/get_youtube_playlist_data.py"
+ 1431  python -u "/home/ema_ryu/valorant-map-project/scripts/get_youtube_playlist_data.py" | grep Unknown
+ 1432  python -u "/home/ema_ryu/valorant-map-project/scripts/get_youtube_playlist_data.py" | grep "Unknown Map"
+ 1433  python -u "/home/ema_ryu/valorant-map-project/scripts/get_youtube_playlist_data.py" 
+ 1434  npm run dev
+ 1435  netlify deploy --prod
+ 1436  netlify sites:update --name valorant-point-viewer
+ 1437  netlify status
+ 1438  npm run dev
+ 1439  npm run dev --prod
+ 1440  netlify deploy --prod
+ 1441  /bin/python /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/printEnvVariablesToFile.py /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/deactivate/bash/envVars.txt
+ 1442  claude
+ 1443  netlify deploy --prod
+ 1444  npm run dev
+ 1445  netlify deploy --prod
+ 1446  /bin/python /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/printEnvVariablesToFile.py /home/ema_ryu/.vscode-server/extensions/ms-python.python-2024.4.1/python_files/deactivate/bash/envVars.txt
+ 1447  npm run dev
+ 1448  netlify deploy --prod
+ 1449  npm run dev
+ 1450  netlify deploy --prod
+ 1451  npm run dev
+ 1452  netlify deploy --prod
+ 1453  claude
+ 1454  claude
+ 1455  netlify deploy --prod
+ 1456  npm run dev
+ 1457  netlify deploy --prod
+ 1458  npm run dev
+ 1459  netlify deploy --prod
+ 1460  npm run dev
+ 1461  claude
+ 1462  python -u "/home/ema_ryu/valorant-map-project/scripts/sandbox.py"
+ 1463  source /home/ema_ryu/valorant-map-project/venv/bin/activate
+ 1464  python -u "/home/ema_ryu/valorant-map-project/scripts/get_youtube_playlist_data.py"
+ 1465  python -u "/home/ema_ryu/valorant-map-project/scripts/tempCodeRunnerFile.py"
+ 1466  python -u "/home/ema_ryu/valorant-map-project/scripts/get_youtube_playlist_data.py"
+ 1467  scripts/sandbox.py
+ 1468  python3 scripts/sandbox.py
+ 1469  claude
+ 1470  python -u "/home/ema_ryu/valorant-map-project/scripts/sandbox.py"
+ 1471  cls
+ 1472  cd tmp/eita/
+ 1473  ls
+ 1474  gcc prog1.c prog1.o
+ 1475  gcc prog1.c -o prog1.o
+ 1476  ls
+ 1477  gcc prog2.c -o prog2.o
+ 1478  gcc prog3.c -o prog3.o
+ 1479  gcc prog4.c -o prog4.o
+ 1480  gcc prog5.c -o prog5.o
+ 1481  ls
+ 1482  echo " c c c b b a a" 
+ 1483  echo " c c c b b a a" > input.txt
+ 1484  ls
+ 1485  ./prog1.o < input.txt 
+ 1486  ./prog1.o < input.txt | ./prog2.o 
+ 1487  ./prog1.o < input.txt | ./prog2.o  | ./prog3.o 
+ 1488  code input.txt 
+ 1489  ./prog1.o < input.txt | ./prog2.o  | ./prog3.o 
+ 1490  ./prog1.o < input.txt | ./prog2.o 
+ 1491  ./prog1.o < input.txt | ./prog2.o  | ./prog3.o 
+ 1492  ./prog1.o < input.txt | ./prog2.o  | ./prog3.o | ./prog4.o 
+ 1493  ./prog1.o < input.txt | ./prog2.o  | ./prog3.o | ./prog4.o  | ./prog5.o 
+ 1494  echo " "
+ 1495  echo " " > blank.txt
+ 1496  ls
+ 1497  cat blank.txt 
+ 1498  ./prog1.o < blank.txt | ./prog2.o  | ./prog3.o | ./prog4.o  | ./prog5.o
+ 1499  code blanku_zenkaku.txt
+ 1500  ./prog1.o < blank_zenkaku.txt | ./prog2.o  | ./prog3.o | ./prog4.o  | ./prog5.o
+ 1501  ls
+ 1502  npm run dev
+ 1503  netlify deploy --prod
+ 1504  npm run dev
+ 1505  netlify deploy --prod
+ 1506  npm run dev
+ 1507  netlify deploy --prod
+ 1508  claude
+ 1509  npm run dev
+ 1510  netlify deploy --prod
+ 1511  npm run dev
+ 1512  source /home/ema_ryu/valorant-map-project/venv/bin/activate
+ 1513  claude
+ 1514  clear
+ 1515  netlify deploy --prod
+ 1516  git push origin feature/improve-navigation-and-ui 
+ 1517  git checkout main
+ 1518  git pull
+ 1519  git branch
+ 1520  git branch -d feature/improve-navigation-and-ui 
+ 1521  git checkout -b edit
+ 1522  git branch
+ 1523  claude
+ 1524  python -u "/home/ema_ryu/valorant-map-project/scripts/sandbox.py"
+ 1525  source /home/ema_ryu/valorant-map-project/venv/bin/activate
+ 1526  python -u "/home/ema_ryu/valorant-map-project/scripts/sandbox.py"
+ 1527  netlify  deploy --prod
+ 1528  python -u "/home/ema_ryu/valorant-map-project/scripts/sandbox.py"
+ 1529  netlify  deploy --prod
+ 1530  clear
+ 1531  claude
+ 1532  python -u "/home/ema_ryu/valorant-map-project/scripts/sandbox.py"
+ 1533  netlify  deploy --prod
+ 1534  python -u "/home/ema_ryu/valorant-map-project/scripts/sandbox.py"
+ 1535  netlify  deploy --prod
+ 1536  python -u "/home/ema_ryu/valorant-map-project/scripts/sandbox.py"
+ 1537  netlify deploy --prod
+ 1538  git branch
+ 1539  git push  origin feature/ui-improvements 
+ 1540  git checkout main 
+ 1541  git pull
+ 1542  git branch -d feature/ui-improvements 
+ 1543  git branch
+ 1544  git checkout -b edit
+ 1545  git branch
+ 1546  npm run dev
+ 1547  claude
+ 1548  netlify deploy --prod
+ 1549  source /home/ema_ryu/valorant-map-project/venv/bin/activate
+ 1550  python -u "/home/ema_ryu/valorant-map-project/scripts/sandbox.py"
+ 1551  source /home/ema_ryu/valorant-map-project/venv/bin/activate
+ 1552  claude
+ 1553  source /home/ema_ryu/valorant-map-project/venv/bin/activate
+ 1554  claude
+ 1555  python -u "/home/ema_ryu/valorant-map-project/scripts/sandbox.py"
+ 1556  source /home/ema_ryu/valorant-map-project/venv/bin/activate
+ 1557  python -u "/home/ema_ryu/valorant-map-project/scripts/sandbox.py"
+ 1558  source /home/ema_ryu/valorant-map-project/venv/bin/activate
+ 1559  npm run dev
+ 1560  netlify deploy --prod
+ 1561  npm run dev
+ 1562  npm run dev
+ 1563  netlify deploy --prod
+ 1564  claude
+ 1565  npm run devb
+ 1566  npm run dev
+ 1567  claude 
+ 1568  npm run dev
+ 1569  claude
+ 1570  claude 
+ 1571  npm run dev
+ 1572  claude
+ 1573  npm run dev
+ 1574  source /home/ema_ryu/valorant-map-project/venv/bin/activate
+ 1575  aisiterunokotobajatarinaikurainikimigasuko
+ 1576  claude
+ 1577  npm run dev
+ 1578  netlify deploy --prod
+ 1579  npm run dev
+ 1580  netlify deploy --prod
+ 1581  python -u "/home/ema_ryu/valorant-map-project/scripts/sandbox.py"
+ 1582  source /home/ema_ryu/valorant-map-project/venv/bin/activate
+ 1583  python -u "/home/ema_ryu/valorant-map-project/scripts/sandbox.py"
+ 1584  netlify deplpy --prod
+ 1585  netlify deploy --prod
+ 1586  python -u "/home/ema_ryu/valorant-map-project/scripts/sandbox.py"
+ 1587  netlify deploy --prod
+ 1588  python -u "/home/ema_ryu/valorant-map-project/scripts/sandbox.py"
+ 1589  netlify deploy --prod
+ 1590  source /home/ema_ryu/valorant-map-project/venv/bin/activate
+ 1591  claude
+ 1592  netlify deploy --prod
+ 1593  claude
+ 1594  netlify deploy --prod
+ 1595  npm run dev
+ 1596  netlify deploy --prod
+ 1597  claude
+ 1598  npm run dev
+ 1599  netlify deploy --prod
+ 1600  npm run dev
+ 1601  netlify deploy --prod
+ 1602  npm run dev
+ 1603  netlify deploy --prod
+ 1604  npm run dev
+ 1605  cd ../
+ 1606  git clone git@github.com:emar27181/minecraft-auto-builder.git
+ 1607  cd minecraft-auto-builder/
+ 1608  code .
+ 1609  claude
+ 1610  cd ../
+ 1611  ls
+ 1612  cd my-color-recommend-ui-project
+ 1613  ls
+ 1614  clear
+ 1615  ls
+ 1616  claude
+ 1617  netlify deploy --prod
+ 1618  ls
+ 1619  claude
+ 1620  ls
+ 1621  git branch
+ 1622  git checkout -b edit
+ 1623  git branch
+ 1624  claude
+ 1625  gemini
+ 1626  npm run dev
+ 1627  claude
+ 1628  npm run dev
+ 1629  claude
+ 1630  npx @astrojs/upgrade
+ 1631  npm run de
+ 1632  npm run dev
+ 1633  claude
+ 1634  npm run dev
+ 1635  npm run dev
+ 1636  cd ../
+ 1637  ls
+ 1638  git clone
+ 1639  git clone git@github.com:emar27181/clip-downloader.git
+ 1640  code clip-downloader/
+ 1641  git checkout -b edit
+ 1642  python venv -m venv
+ 1643  python -m venv venv
+ 1644  source venv/bin/activate
+ 1645  code .
+ 1646  claude
+ 1647  /usr/bin/env python3 "/home/ema_ryu/clip-downloader/backend/src/sandbox.py"
+ 1648  source /home/ema_ryu/clip-downloader/venv/bin/activate
+ 1649  /usr/bin/env python3 "/home/ema_ryu/clip-downloader/backend/src/sandbox.py"
+ 1650  /usr/bin/env python3 "/home/ema_ryu/clip-downloader/backend/src/sandbox.py" --test
+ 1651  claude
+ 1652  netlify deploy --prod
+ 1653  npm run dev
+ 1654  claude 
+ 1655  npm run dev
+ 1656  claude
+ 1657  npm run dev
+ 1658  claude
+ 1659  claude
+ 1660  npm run dev
+ 1661  claude
+ 1662  claude
+ 1663  npm run dev
+ 1664  claude
+ 1665  claude
+ 1666  npm run dev
+ 1667  printenv > "/tmp/tmp-3951zmQBFK7N1Gh.txt"
+ 1668  npm run dev
+ 1669  claude
+ 1670  npm run dev
+ 1671  calude
+ 1672  claude
+ 1673  npm run  dev
+ 1674  npm run dev
+ 1675  claude
+ 1676  cd ../
+ 1677  git clone git@github.com:emar27181/flex-rail-map-project.git
+ 1678  code flex-rail-map-project/
+ 1679  claude
+ 1680  git push origin feature/layout-optimization-and-color-extraction-improvements 
+ 1681  git checkout main
+ 1682  git pull
+ 1683  git branch -d feature/layout-optimization-and-color-extraction-improvements 
+ 1684  git branch
+ 1685  git checkout -b edit
+ 1686  git branch
+ 1687  git branch
+ 1688  gitc checkout -b edit
+ 1689  git checkout -b edit
+ 1690  git branch
+ 1691  claude
+ 1692  claude
+ 1693  git branhc
+ 1694  git branch
+ 1695  git push origin feature/documentation-and-structure-improvements 
+ 1696  claude
+ 1697  git checkout main
+ 1698  git pull
+ 1699  git branch
+ 1700  git branch -d feature/documentation-and-structure-improvements 
+ 1701  git branch
+ 1702  git checkout -b edit
+ 1703  git branch
+ 1704  claude
+ 1705  source /mnt/c/WSL-directory/my-color-recommendation-project/venv_color_recommendation/bin/activate
+ 1706  npm run dev
+ 1707  claude
+ 1708  netlify deploy --prod
+ 1709  npm run dev
+ 1710  claude
+ 1711  cd backend/
+ 1712  npm install
+ 1713  npm run dev
+ 1714  npm run dev
+ 1715  flusk run
+ 1716  flask run
+ 1717  cd frontend/
+ 1718  npm install
+ 1719  npm run dev
+ 1720  ls
+ 1721  npm install
+ 1722  npm run dev
+ 1723  cd ../
+ 1724  git clone git@github.com:emar27181/test-game-project.git
+ 1725  code test-game-project/
+ 1726  git checkout -b edit
+ 1727  git branch
+ 1728  gemini
+ 1729  npm run dev
+ 1730  mv app/* ./
+ 1731  sudo mv app/* ./
+ 1732  sudo mvidr app/* ./
+ 1733  sudo mvdir app/* ./
+ 1734  npm run dev
+ 1735  claude
+ 1736  python -u "/mnt/c/WSL-directory/my-color-recommendation-project/src/color_recommendation/sandbox2.py"
+ 1737  gemini
+ 1738  claude
+ 1739  cd app/
+ 1740  ls
+ 1741  npm install
+ 1742  npm run dev
+ 1743  npm run dev
+ 1744  claude
+ 1745  source /mnt/c/WSL-directory/my-color-recommendation-project/venv_color_recommendation/bin/activate
+ 1746  claude
+ 1747  python -u "/mnt/c/WSL-directory/my-color-recommendation-project/src/color_recommendation/tempCodeRunnerFile.py"
+ 1748  source /mnt/c/WSL-directory/my-color-recommendation-project/venv_color_recommendation/bin/activate
+ 1749  python -u "/mnt/c/WSL-directory/my-color-recommendation-project/src/color_recommendation/tempCodeRunnerFile.py"
+ 1750  python -u "/mnt/c/WSL-directory/my-color-recommendation-project/src/color_recommendation/sandbox2.py"
+ 1751  flask run
+ 1752  python3
+ 1753  python3 src/sandbox_gui.py 
+ 1754  claude
+ 1755  clear
+ 1756  claude
+ 1757  python -u "/mnt/c/WSL-directory/my-color-recommendation-project/src/color_recommendation/sandbox2.py"
+ 1758  source /mnt/c/WSL-directory/my-color-recommendation-project/venv_color_recommendation/bin/activate
+ 1759  python -u "/mnt/c/WSL-directory/my-color-recommendation-project/src/color_recommendation/sandbox2.py"
+ 1760  ls -a
+ 1761  code .env 
+ 1762  /usr/bin/env python3 "/mnt/c/WSL-directory/my-color-recommendation-project/test_instagram_auth.py"
+ 1763  cd src/color_recommendation/
+ 1764  /usr/bin/env python3 "/mnt/c/WSL-directory/my-color-recommendation-project/test_instagram_auth.py"
+ 1765  instaloader
+ 1766  instaloader --help
+ 1767  instaloader --login
+ 1768  instaloader login
+ 1769  instaloader --login=emachan27181
+ 1770  instaloader --login=emachansub
+ 1771  python -u "/mnt/c/WSL-directory/my-color-recommendation-project/src/color_recommendation/sandbox2.py"
+ 1772  claude
+ 1773  npm run dev
+ 1774  npm i -g @anthropic-ai/claude-code
+ 1775  npm i  @anthropic-ai/claude-code
+ 1776  npm run dev
+ 1777  source /mnt/c/WSL-directory/my-color-recommendation-project/venv_color_recommendation/bin/activate
+ 1778  claude
+ 1779  npm run dev
+ 1780  netlify deploy --prod
+ 1781  npm run dev
+ 1782  netlify deploy --prod
+ 1783  claude
+ 1784  clear
+ 1785  claude
+ 1786  gemini
+ 1787  cd frontend/
+ 1788  npm run dev
+ 1789  cd backend/
+ 1790  flask run
+ 1791  python src/
+ 1792  ls
+ 1793  cat server.js 
+ 1794  python  server.js 
+ 1795  python  src/sandbox.py 
+ 1796  python3  src/sandbox.py 
+ 1797  history 
+ 1798  history | grep "python"
+ 1799  history | grep "python" | grep "backend"
+ 1800  python3  src/sandbox.py 
+ 1801  python3  src/sandbox.py --test
+ 1802  source ../venv/bin/activate
+ 1803  python3  src/sandbox.py --test
+ 1804  python3  src/sandbox.py 
+ 1805  python3  src/sandbox.py --test
+ 1806  npm run edv
+ 1807  npm run dev
+ 1808  clear
+ 1809  claude
+ 1810  clear
+ 1811  claude
+ 1812  claude
+ 1813  npm run dev
+ 1814  npm install
+ 1815  npm run dev
+ 1816  netlify deploy --prod
+ 1817  npm run dev
+ 1818  npm install -g @openai/codex
+ 1819  codex
+ 1820  git checkout -b edit
+ 1821  git branch
+ 1822  codex
+ 1823  claude
+ 1824  c
+ 1825  netlify deploy --prod
+ 1826  cd backend/
+ 1827  npm run dev
+ 1828  cd frontend/
+ 1829  npm run dev
+ 1830  clear
+ 1831  claude
+ 1832  ks
+ 1833  ls
+ 1834  clear
+ 1835  ks
+ 1836  lsc
+ 1837  echo "abc
+ 1838  ""
+ 1839  a
+ 1840  echo "abc
+ 1841  "
+ 1842  netlify deploy --prod
+ 1843  npm run build
+ 1844  npm run dev
+ 1845  claude
+ 1846  netlify deploy --prod
+ 1847  npm run dev
+ 1848  cd ../
+ 1849  git clone git@github.com:emar27181/raika-homepage-project.git
+ 1850  code raika-homepage-project/
+ 1851  npm run dev
+ 1852  code flex-rail-map-project/
+ 1853  npm run dev
+ 1854  cd flex-rail-map-project/
+ 1855  npm run dev
+ 1856  clear
+ 1857  npm run dev
+ 1858  netlify deploy --prod
+ 1859  npm run dev
+ 1860  netlify deploy --prod
+ 1861  netlify sites:update
+ 1862  netlify deploy --prod
+ 1863  npm run dev
+ 1864  netlify deploy --prod
+ 1865  npm run dev
+ 1866  claude
+ 1867  npm run dev
+ 1868  cd ../
+ 1869  git clone git@github.com:emar27181/memorio-project.git
+ 1870  code .
+ 1871  code memorio-project/
+ 1872  python -u "/mnt/c/WSL-directory/my-color-recommendation-project/src/color_recommendation/sandbox2.py"
+ 1873  source /mnt/c/WSL-directory/my-color-recommendation-project/venv_color_recommendation/bin/activate
+ 1874  ls *.session
+ 1875  ls
+ 1876  ls -a *.session
+ 1877  ls 
+ 1878  ls -a
+ 1879  clear
+ 1880  instaloader 
+ 1881  instaloader --login emachan27181
+ 1882  instaloader --login emachansub
+ 1883  instaloader --login emachan27181 
+ 1884  instaloader --login=emachan27181 
+ 1885  instaloader --login=emachansub
+ 1886  python -u "/mnt/c/WSL-directory/my-color-recommendation-project/src/color_recommendation/sandbox2.py"
+ 1887  git branch
+ 1888  npm run dev
+ 1889  npm run expo start
+ 1890  npm  expo start
+ 1891  expo start
+ 1892  npm install
+ 1893  npm start
+ 1894  claude 
+ 1895  git checkout -b edit
+ 1896  claude 
+ 1897  instaloader --login=emachansub
+ 1898  claude
+ 1899  npm run 
+ 1900  npm start
+ 1901  expo start
+ 1902  npm install
+ 1903  npm start
+ 1904  npx expo upgrade
+ 1905  npm start
+ 1906  npm install
+ 1907  claude
+ 1908  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex02-01.c -o ex02-01 && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex02-01
+ 1909  source /mnt/c/WSL-directory/my-c-project/venv/bin/activate
+ 1910  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex02-01.c -o ex02-01 && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex02-01
+ 1911  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex02-02.c -o ex02-02 && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex02-02
+ 1912  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex02-03.c -o ex02-03 && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex02-03
+ 1913  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex02-04.c -o ex02-04 && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex02-04
+ 1914  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex02-06.c -o ex02-06 && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex02-06
+ 1915  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex02-07.c -o ex02-07 && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex02-07
+ 1916  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex02-06.c -o ex02-06 && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex02-06
+ 1917  cd ../
+ 1918  ls
+ 1919  ls | grep gyro
+ 1920  cd ./my-gyro-app-project/
+ 1921  code.
+ 1922  code .
+ 1923  claude
+ 1924  npm run dev
+ 1925  npm run 
+ 1926  expo start
+ 1927  npm start
+ 1928  claude 
+ 1929  npm start
+ 1930  claude
+ 1931  source /mnt/c/WSL-directory/my-c-project/venv/bin/activate
+ 1932  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025b/sandbox.py"
+ 1933  source /mnt/c/WSL-directory/my-c-project/venv/bin/activate
+ 1934  ks
+ 1935  ls
+ 1936  pwd
+ 1937  ls
+ 1938  claude
+ 1939  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025b/sandbox.py"
+ 1940  source /mnt/c/WSL-directory/my-c-project/venv/bin/activate
+ 1941  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025b/sandbox.py"
+ 1942  cat src/scoring_2025b/chap01/data/output/result_chap01_ex01.json
+ 1943  cat src/scoring_2025b/chap01/data/output/result_chap01_ex01.json | grep exe
+ 1944  cat src/scoring_2025b/chap01/data/output/result_chap01_ex01.json | grep exe | grep cm
+ 1945  cat src/scoring_2025b/chap01/data/output/result_chap01_ex01.json | grep exe | grep com
+ 1946  cat src/scoring_2025b/chap01/data/output/result_chap01_ex01.json | grep exe | grep -r com
+ 1947  ls
+ 1948  cler
+ 1949  clear
+ 1950  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025b/sandbox.py"
+ 1951  npm run dev
+ 1952  ls
+ 1953  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex03-01.c -o ex03-01 && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex03-01
+ 1954  source /mnt/c/WSL-directory/my-c-project/venv/bin/activate
+ 1955  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex03-01.c -o ex03-01 && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex03-01
+ 1956  cat sample.txt 
+ 1957  wc sample.txt 
+ 1958  ls -n sample.txt 
+ 1959  clear
+ 1960  ls -l sample
+ 1961  ls -l sample.txt 
+ 1962  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex03-02.c -o ex03-02 && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex03-02
+ 1963  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex03-02.c -o ex03-02 && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex03-02 
+ 1964  ls sample*
+ 1965  cat sample1.txt 
+ 1966  cat sample2.txt 
+ 1967  cat sample3.txt 
+ 1968  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex03-02.c -o ex03-02 && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex03-02 sample1.txt sample2.txt 
+ 1969  cat sample1.txt 
+ 1970  cat sample2.txt 
+ 1971  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex03-04.c -o ex03-04 && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex03-04
+ 1972  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex03-04.c -o ex03-04 && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex03-04 sample2.txt 
+ 1973  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex03-05.c -o ex03-05 && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex03-05
+ 1974  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex03-05.c -o ex03-05 && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex03-05 sample1.txt 
+ 1975  echo -n > blank.txt
+ 1976  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex03-06.c -o ex03-06 && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex03-06
+ 1977  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex03-06.c -o ex03-06 && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex03-06 blank.txt blank.txt 
+ 1978  cat sample.txt 
+ 1979  cat blank.txt 
+ 1980  cmp sample.txt  blank.txt 
+ 1981  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex03-06.c -o ex03-06 && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex03-06 sample.txt blank.txt 
+ 1982  cmp blank.txt  blank.txt 
+ 1983  echo "aaa"  -> tmp
+ 1984  cat tmp 
+ 1985  sl
+ 1986  nano a.txt
+ 1987  kill %1
+ 1988  clear
+ 1989  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025b/sandbox.py"
+ 1990  source /mnt/c/WSL-directory/my-c-project/venv/bin/activate
+ 1991  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025b/sandbox.py"
+ 1992  source /mnt/c/WSL-directory/my-c-project/venv/bin/activate
+ 1993  python -u "/mnt/c/WSL-directory/my-c-project/src/scoring_2025b/sandbox.py"
+ 1994  git brancgh
+ 1995  git branch
+ 1996  npm run dev
+ 1997  claude
+ 1998  npm run dev
+ 1999  cd "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/" && gcc -fexec-charset=CP932 ex04-00.c -o ex04-00 && "/mnt/c/WSL-directory/my-c-project/src/pastSubmitted/"ex04-00
+ 2000  ls
+ 2001  cat test
+ 2002  cat test.txt 
+ 2003  ls
+ 2004  cat sample.txt 
+ 2005  cat sample2.txt 
+ 2006  cat sample3.txt 
+ 2007  code sample.txt 
+ 2008  cat sample.txt 
+ 2009  cat -n sample.txt 
+ 2010  history | grep od
+ 2011  clear
+ 2012  cat -n sample.txt 
+ 2013  ls
+ 2014  ls *o
+ 2015  gcc ex04-01.c -o ex04-01.o
+ 2016  ls *o
+ 2017  gcc ex04-02.c -o ex04-02.o
+ 2018  gcc ex04-04-re.c -o ex04-04.o
+ 2019  gcc ex04-00.c -o ex04-00.o
+ 2020  ./ex04-00.o
+ 2021  ./ex04-00.o sample.txt 
+ 2022  ./ex04-01.o sample.txt sample.txt 
+ 2023  cler
+ 2024  cat sample.txt sample.txt 
+ 2025  cat -nclear
+ 2026  a
+ 2027  clea
+ 2028  clear
+ 2029  ls
+ 2030  clear
+ 2031  ./ex04-02.o sample.txt sample.txt 
+ 2032  ./ex04-02.o -n sample.txt sample.txt 
+ 2033  ./ex04-04.o sample.txt sample.txt 
+ 2034  ./ex04-04.o -n sample.txt sample.txt 
+ 2035  cat -n sample.txt sample.txt 
+ 2036  ls -l
+ 2037  cat -n sample.txt sample.txt 
+ 2038  ls -l
+ 2039  cat -n sample.txt sample.txt 
+ 2040  ./ex04-04.o -n sample.txt sample.txt 
+ 2041  cat -n sample.txt sample.txt 
+ 2042  ./ex04-04.o -n sample.txt sample.txt 
+ 2043  ./ex04-04.o -n -h1 sample.txt sample.txt 
+ 2044  ./ex04-04.o -n -h3 sample.txt sample.txt 
+ 2045  ./ex04-04.o -n -h3 -t8  sample.txt sample.txt 
+ 2046  ./ex04-04.o -n -h9 -t8  sample.txt sample.txt 
+ 2047  ./ex04-04.o -n -h1 -t8  sample.txt sample.txt 
+ 2048  history
+ 2049  history > hoge.txt
